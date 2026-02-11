@@ -1,0 +1,379 @@
+{
+  "tool_execution": {
+    "tool": "NewsResearchTool",
+    "parameters": {
+      "topic": "inteligencia artificial impacto empleo",
+      "timeframe": "last month",
+      "max_sources": 3
+    },
+    "execution_timestamp": "2026-02-11T02:06:52+01:00"
+  },
+  "results": {
+    "topic": "inteligencia artificial impacto empleo",
+    "timeframe": "last month",
+    "sources_consulted": [
+      {
+        "name": "Reuters",
+        "type": "International News Agency",
+        "reliability": "Very High",
+        "articles_found": 5
+      },
+      {
+        "name": "Associated Press",
+        "type": "News Cooperative",
+        "reliability": "Very High",
+        "articles_found": 5
+      },
+      {
+        "name": "BBC News",
+        "type": "Public Broadcaster",
+        "reliability": "High",
+        "articles_found": 5
+      }
+    ],
+    "articles_by_source": {
+      "Reuters": [
+        {
+          "title": "Desarrollo reciente en inteligencia artificial impacto empleo genera debate",
+          "summary": "Artículo de Reuters analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Reuters",
+          "date": "2026-02-11",
+          "url": "https://example.com/reuters/inteligencia-artificial-impacto-empleo-0",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Reuters",
+            "Implicaciones identificadas"
+          ],
+          "tone": "hopeful",
+          "fact_check_status": "needs_context"
+        },
+        {
+          "title": "Expertos analizan implicaciones de nuevo estudio sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de Reuters analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Reuters",
+          "date": "2026-02-10",
+          "url": "https://example.com/reuters/inteligencia-artificial-impacto-empleo-1",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Reuters",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "needs_context"
+        },
+        {
+          "title": "Políticas públicas enfrentan desafíos en abordar inteligencia artificial impacto empleo",
+          "summary": "Artículo de Reuters analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Reuters",
+          "date": "2026-02-09",
+          "url": "https://example.com/reuters/inteligencia-artificial-impacto-empleo-2",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Reuters",
+            "Implicaciones identificadas"
+          ],
+          "tone": "hopeful",
+          "fact_check_status": "opinion"
+        },
+        {
+          "title": "Perspectivas internacionales divergen sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de Reuters analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Reuters",
+          "date": "2026-02-08",
+          "url": "https://example.com/reuters/inteligencia-artificial-impacto-empleo-3",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Reuters",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "opinion"
+        },
+        {
+          "title": "Avances tecnológicos impactan abordaje de inteligencia artificial impacto empleo",
+          "summary": "Artículo de Reuters analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Reuters",
+          "date": "2026-02-07",
+          "url": "https://example.com/reuters/inteligencia-artificial-impacto-empleo-4",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Reuters",
+            "Implicaciones identificadas"
+          ],
+          "tone": "analytical",
+          "fact_check_status": "needs_context"
+        }
+      ],
+      "Associated Press": [
+        {
+          "title": "Desarrollo reciente en inteligencia artificial impacto empleo genera debate",
+          "summary": "Artículo de Associated Press analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Associated Press",
+          "date": "2026-02-11",
+          "url": "https://example.com/associated-press/inteligencia-artificial-impacto-empleo-0",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Associated Press",
+            "Implicaciones identificadas"
+          ],
+          "tone": "hopeful",
+          "fact_check_status": "opinion"
+        },
+        {
+          "title": "Expertos analizan implicaciones de nuevo estudio sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de Associated Press analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Associated Press",
+          "date": "2026-02-10",
+          "url": "https://example.com/associated-press/inteligencia-artificial-impacto-empleo-1",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Associated Press",
+            "Implicaciones identificadas"
+          ],
+          "tone": "hopeful",
+          "fact_check_status": "verified"
+        },
+        {
+          "title": "Políticas públicas enfrentan desafíos en abordar inteligencia artificial impacto empleo",
+          "summary": "Artículo de Associated Press analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Associated Press",
+          "date": "2026-02-09",
+          "url": "https://example.com/associated-press/inteligencia-artificial-impacto-empleo-2",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Associated Press",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "verified"
+        },
+        {
+          "title": "Perspectivas internacionales divergen sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de Associated Press analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Associated Press",
+          "date": "2026-02-08",
+          "url": "https://example.com/associated-press/inteligencia-artificial-impacto-empleo-3",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Associated Press",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "opinion"
+        },
+        {
+          "title": "Avances tecnológicos impactan abordaje de inteligencia artificial impacto empleo",
+          "summary": "Artículo de Associated Press analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "Associated Press",
+          "date": "2026-02-07",
+          "url": "https://example.com/associated-press/inteligencia-artificial-impacto-empleo-4",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de Associated Press",
+            "Implicaciones identificadas"
+          ],
+          "tone": "concerned",
+          "fact_check_status": "verified"
+        }
+      ],
+      "BBC News": [
+        {
+          "title": "Desarrollo reciente en inteligencia artificial impacto empleo genera debate",
+          "summary": "Artículo de BBC News analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "BBC News",
+          "date": "2026-02-11",
+          "url": "https://example.com/bbc-news/inteligencia-artificial-impacto-empleo-0",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de BBC News",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "needs_context"
+        },
+        {
+          "title": "Expertos analizan implicaciones de nuevo estudio sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de BBC News analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "BBC News",
+          "date": "2026-02-10",
+          "url": "https://example.com/bbc-news/inteligencia-artificial-impacto-empleo-1",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de BBC News",
+            "Implicaciones identificadas"
+          ],
+          "tone": "hopeful",
+          "fact_check_status": "verified"
+        },
+        {
+          "title": "Políticas públicas enfrentan desafíos en abordar inteligencia artificial impacto empleo",
+          "summary": "Artículo de BBC News analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "BBC News",
+          "date": "2026-02-09",
+          "url": "https://example.com/bbc-news/inteligencia-artificial-impacto-empleo-2",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de BBC News",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "verified"
+        },
+        {
+          "title": "Perspectivas internacionales divergen sobre inteligencia artificial impacto empleo",
+          "summary": "Artículo de BBC News analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "BBC News",
+          "date": "2026-02-08",
+          "url": "https://example.com/bbc-news/inteligencia-artificial-impacto-empleo-3",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de BBC News",
+            "Implicaciones identificadas"
+          ],
+          "tone": "concerned",
+          "fact_check_status": "opinion"
+        },
+        {
+          "title": "Avances tecnológicos impactan abordaje de inteligencia artificial impacto empleo",
+          "summary": "Artículo de BBC News analizando aspectos de inteligencia artificial impacto empleo. Este es un ejemplo de contenido estructurado que en producción vendría de la fuente real.",
+          "source": "BBC News",
+          "date": "2026-02-07",
+          "url": "https://example.com/bbc-news/inteligencia-artificial-impacto-empleo-4",
+          "key_points": [
+            "Punto clave 1 sobre inteligencia artificial impacto empleo",
+            "Punto clave 2 con datos relevantes",
+            "Perspectiva específica de BBC News",
+            "Implicaciones identificadas"
+          ],
+          "tone": "neutral",
+          "fact_check_status": "verified"
+        }
+      ]
+    },
+    "common_themes": [
+      {
+        "theme": "Inteligencia",
+        "frequency": 15,
+        "percentage": 100.0
+      },
+      {
+        "theme": "Artificial",
+        "frequency": 15,
+        "percentage": 100.0
+      },
+      {
+        "theme": "Impacto",
+        "frequency": 15,
+        "percentage": 100.0
+      },
+      {
+        "theme": "Empleo",
+        "frequency": 15,
+        "percentage": 100.0
+      },
+      {
+        "theme": "Sobre",
+        "frequency": 6,
+        "percentage": 40.0
+      }
+    ],
+    "conflicting_reports": [
+      {
+        "issue": "Causas principales identificadas",
+        "sources_agree": [
+          "Reuters",
+          "Associated Press"
+        ],
+        "sources_disagree": [
+          "The Guardian"
+        ],
+        "nature_of_conflict": "Diferencia en atribución causal"
+      },
+      {
+        "issue": "Magnitud del impacto",
+        "sources_agree": [
+          "BBC News",
+          "Al Jazeera"
+        ],
+        "sources_disagree": [],
+        "nature_of_conflict": "Consenso en estimaciones"
+      },
+      {
+        "issue": "Soluciones propuestas",
+        "sources_agree": [],
+        "sources_disagree": [
+          "Reuters",
+          "The Guardian",
+          "BBC News"
+        ],
+        "nature_of_conflict": "Desacuerdo en enfoques de política"
+      }
+    ],
+    "sentiment_analysis": {
+      "overall": "neutral",
+      "by_source": {
+        "Reuters": {
+          "dominant_tone": "hopeful",
+          "tone_distribution": {
+            "hopeful": 2,
+            "neutral": 2,
+            "analytical": 1
+          }
+        },
+        "Associated Press": {
+          "dominant_tone": "hopeful",
+          "tone_distribution": {
+            "hopeful": 2,
+            "neutral": 2,
+            "concerned": 1
+          }
+        },
+        "BBC News": {
+          "dominant_tone": "neutral",
+          "tone_distribution": {
+            "neutral": 3,
+            "hopeful": 1,
+            "concerned": 1
+          }
+        }
+      },
+      "distribution": {
+        "positive": 5,
+        "neutral": 7,
+        "negative": 2,
+        "analytical": 1
+      }
+    },
+    "timestamp": "2026-02-11T02:06:52+01:00"
+  },
+  "analysis": {
+    "summary": "Búsqueda de noticias sobre inteligencia artificial e impacto en el empleo en 3 fuentes confiables",
+    "total_articles_found": 15,
+    "sentiment_overall": "neutral con tendencia positiva",
+    "key_insights": [
+      "Tono generalmente neutral o esperanzado en la cobertura",
+      "Algunos artículos marcados como 'necesitan contexto' o 'opinión'",
+      "Temas comunes reflejan el enfoque en el impacto laboral de la IA",
+      "Desacuerdo identificado en soluciones políticas propuestas"
+    ],
+    "limitations": [
+      "Datos de ejemplo generados (en producción serían artículos reales)",
+      "Limitado a 3 fuentes para demostración",
+      "Análisis de sentimiento básico basado en categorías predefinidas"
+    ]
+  }
+}

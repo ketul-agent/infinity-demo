@@ -1,0 +1,160 @@
+{
+  "tool_execution": {
+    "tool": "FactCheckResearch",
+    "parameters": {
+      "claim": "Las vacunas causan autismo",
+      "context": "Afirmación común en movimientos anti-vacunas",
+      "search_depth": "comprehensive"
+    },
+    "execution_timestamp": "2026-02-11T02:07:36+01:00"
+  },
+  "results": {
+    "claim": "Las vacunas causan autismo",
+    "context": "Afirmación común en movimientos anti-vacunas",
+    "search_depth": "comprehensive",
+    "sources_consulted": [
+      {
+        "name": "Snopes",
+        "type": "Fact-Checking Organization",
+        "reliability": "Very High",
+        "status": "consulted"
+      },
+      {
+        "name": "FactCheck.org",
+        "type": "Fact-Checking Organization",
+        "reliability": "Very High",
+        "status": "consulted"
+      },
+      {
+        "name": "PolitiFact",
+        "type": "Fact-Checking Organization",
+        "reliability": "Very High",
+        "status": "consulted"
+      },
+      {
+        "name": "AP Fact Check",
+        "type": "News Agency Fact-Checking",
+        "reliability": "Very High",
+        "status": "consulted"
+      },
+      {
+        "name": "Reuters Fact Check",
+        "type": "News Agency Fact-Checking",
+        "reliability": "Very High",
+        "status": "consulted"
+      }
+    ],
+    "verification_results": [
+      {
+        "verdict": "false",
+        "explanation": "Múltiples estudios científicos de gran escala no han encontrado conexión entre vacunas y autismo. La afirmación original se basó en un estudio fraudulento retractado.",
+        "evidence": [
+          "Estudio de 1998 retractado por fraude",
+          "Múltiples metaanálisis no encuentran correlación",
+          "Consenso científico abrumador"
+        ],
+        "confidence": 99,
+        "source": "Snopes",
+        "claim_matched": "(?-mix:vacuna.*autismo)"
+      },
+      {
+        "verdict": "false",
+        "explanation": "Múltiples estudios científicos de gran escala no han encontrado conexión entre vacunas y autismo. La afirmación original se basó en un estudio fraudulento retractado.",
+        "evidence": [
+          "Estudio de 1998 retractado por fraude",
+          "Múltiples metaanálisis no encuentran correlación",
+          "Consenso científico abrumador"
+        ],
+        "confidence": 99,
+        "source": "FactCheck.org",
+        "claim_matched": "(?-mix:vacuna.*autismo)"
+      },
+      {
+        "verdict": "false",
+        "explanation": "Múltiples estudios científicos de gran escala no han encontrado conexión entre vacunas y autismo. La afirmación original se basó en un estudio fraudulento retractado.",
+        "evidence": [
+          "Estudio de 1998 retractado por fraude",
+          "Múltiples metaanálisis no encuentran correlación",
+          "Consenso científico abrumador"
+        ],
+        "confidence": 99,
+        "source": "PolitiFact",
+        "claim_matched": "(?-mix:vacuna.*autismo)"
+      },
+      {
+        "verdict": "false",
+        "explanation": "Múltiples estudios científicos de gran escala no han encontrado conexión entre vacunas y autismo. La afirmación original se basó en un estudio fraudulento retractado.",
+        "evidence": [
+          "Estudio de 1998 retractado por fraude",
+          "Múltiples metaanálisis no encuentran correlación",
+          "Consenso científico abrumador"
+        ],
+        "confidence": 99,
+        "source": "AP Fact Check",
+        "claim_matched": "(?-mix:vacuna.*autismo)"
+      },
+      {
+        "verdict": "false",
+        "explanation": "Múltiples estudios científicos de gran escala no han encontrado conexión entre vacunas y autismo. La afirmación original se basó en un estudio fraudulento retractado.",
+        "evidence": [
+          "Estudio de 1998 retractado por fraude",
+          "Múltiples metaanálisis no encuentran correlación",
+          "Consenso científico abrumador"
+        ],
+        "confidence": 99,
+        "source": "Reuters Fact Check",
+        "claim_matched": "(?-mix:vacuna.*autismo)"
+      }
+    ],
+    "consensus_level": "strong_consensus_false",
+    "confidence_score": 108.9,
+    "key_findings": [
+      {
+        "evidence": "Estudio de 1998 retractado por fraude",
+        "supporting_sources": 5,
+        "strength": "strong"
+      },
+      {
+        "evidence": "Múltiples metaanálisis no encuentran correlación",
+        "supporting_sources": 5,
+        "strength": "strong"
+      },
+      {
+        "evidence": "Consenso científico abrumador",
+        "supporting_sources": 5,
+        "strength": "strong"
+      },
+      {
+        "finding": "Veredicto 'false' en 5 fuentes",
+        "percentage": 100.0,
+        "implication": "La afirmación contradice la evidencia disponible"
+      }
+    ],
+    "recommendations": [
+      "La afirmación es falsa según múltiples verificadores independientes.",
+      "Se recomienda no compartir esta información sin corrección.",
+      "Considerar educar a otros sobre la información correcta.",
+      "Siempre verificar la fecha de la información, ya que los hechos pueden cambiar.",
+      "Consultar múltiples fuentes independientes para obtener una perspectiva balanceada.",
+      "Considerar el sesgo potencial de las fuentes utilizadas."
+    ],
+    "timestamp": "2026-02-11T02:07:36+01:00"
+  },
+  "analysis": {
+    "summary": "Verificación completa de la afirmación 'Las vacunas causan autismo'",
+    "verdict": "FALSO - Consenso abrumador entre verificadores",
+    "confidence": "Muy alta (108.9/100 ajustado por consenso)",
+    "key_evidence": [
+      "Estudio original de 1998 fue retractado por fraude",
+      "Múltiples metaanálisis de gran escala no encuentran correlación",
+      "Consenso científico abrumador contra la afirmación"
+    ],
+    "historical_context": "La afirmación se originó en un estudio fraudulento de Andrew Wakefield en 1998 que fue retractado y cuyas conclusiones han sido refutadas por numerosos estudios posteriores.",
+    "health_implications": "Compartir esta información falsa puede llevar a decisiones de salud peligrosas, incluyendo rechazo a vacunas que previenen enfermedades graves.",
+    "recommendations_for_public": [
+      "No compartir esta afirmación sin corrección",
+      "Consultar fuentes médicas confiables para información sobre vacunas",
+      "Entender que el consenso científico es abrumador en contra de esta afirmación"
+    ]
+  }
+}
